@@ -1,0 +1,35 @@
+name: Publish EONIA NEXUS
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check site assets
+        run: |
+          node --check site/main.js
+          for asset in index.html mark.svg style.css art/{horizon,astra,book,prism}.webp; do
+            test -s "site/$asset" || exit 1
+          done
+      - name: Check responsive layout and navigation
+        run: bash tests/check.sh
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment
