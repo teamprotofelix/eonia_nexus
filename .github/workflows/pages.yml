@@ -19,11 +19,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: refs/heads/main
           persist-credentials: false
+      - name: Verify deployment revision
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - name: Check site assets
         run: |
           node --check site/main.js
-          for asset in index.html mark.svg style.css art/{horizon,astra,book,prism}.webp; do
+          for asset in index.html vision.html vision.css mark.svg style.css art/{horizon,astra,book,prism}.webp; do
             test -s "site/$asset" || exit 1
           done
       - name: Check responsive layout and navigation
