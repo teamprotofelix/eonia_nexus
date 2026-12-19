@@ -8,6 +8,12 @@
 
 [이오니아 넥서스](https://eonia.nexus/) · [GitHub 프로젝트 모음](https://github.com/teamprotofelix)
 
+## 비전과 발전 계획
+
+우리가 아직 질문해야 한다는 것조차 알지 못하는 것을 발견하려 합니다. AI와 함께 익숙한 전제를 검토하고, 낯선 현상을 직접 경험하며, 탐구 전후에 생각이 어떻게 달라졌는지 기록합니다.
+
+[계획서 전문과 창립 선언문](VISION.md) · [웹에서 읽기](https://eonia.nexus/vision.html) · [6단계 로드맵](https://eonia.nexus/vision.html#roadmap)
+
 ## 네 가지 출발점
 
 | 질문 | 직접 탐색하기 | 코드 |

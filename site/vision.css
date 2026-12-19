@@ -1,0 +1,20 @@
+body{word-break:keep-all;overflow-wrap:anywhere}
+.opening{padding-block:clamp(145px,14vw,230px) 84px;background:linear-gradient(0deg,#080911,transparent 55%),linear-gradient(90deg,#080911ee,#08091133),url(art/prism.webp) center/cover}
+h1{font-family:inherit;font-size:clamp(26px,5vw,80px);font-weight:600;line-height:1.32}
+.opening p{color:#f3eaff;font-family:Georgia,serif;font-style:italic;font-size:clamp(16px,1.6vw,24px)}
+.layout{display:grid;grid-template-columns: minmax(220px,1fr) 3fr;gap:6vw;margin-inline:var(--edge)}
+aside{position:sticky;top:36px;align-self:start;padding-top:28px}
+aside a{display:block;padding:10px 0;color:#bfb8d5;font-size:14px}
+aside a:hover,summary:hover{color:#efd59e}
+article{max-width:750px;min-width:0}
+article section{padding:40px 0;border-top:1px solid #ffffff24}
+h2{font-size:clamp(24px,2.6vw,36px);margin:0 0 24px}
+article p{margin:16px 0;color:#ced0df;line-height:1.9}
+strong{display:block;color:#d6c9ff}
+summary{padding:19px 0;cursor:pointer;line-height:1.6;color:#ede6ff}
+summary::marker{color:#bba4ff}
+details{border-bottom:1px solid #ffffff22}
+details p{margin-top:0}
+#declaration p{font-family:serif;color:#eee6db;font-size:1.12rem}
+#declaration p:last-child{color:#ebcf98}
+@media(max-width:880px){.layout{display:block}aside{position:static;display:flex;gap:8px 20px;flex-wrap:wrap;padding:0 0 28px}aside a{padding:6px 0}nav{gap:10px}.opening small{letter-spacing:2px}}
